@@ -199,7 +199,7 @@ if uploaded_file:
 
     # ---------- COMPLIANCE SUMMARY ----------
     if st.button("Generate Compliance Summary"):
-        sections, footer = parse_compliance_summary(generate_compliance_summary(text))
+        sections, footer = parse_compliance_summary(generate_compliance_summary(text, detections))
 
         section_title("📋 Compliance Summary")
         sections_html = "".join(
