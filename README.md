@@ -345,9 +345,3 @@ The raw text returned by `generate_compliance_summary()` mixes headings and bull
 | [pandas](https://pandas.pydata.org) | CSV parsing and tabular data handling |
 | Python `re` | Regex-based sensitive data detection (11 patterns) |
 | Custom CSS | Aurora Luxe glassmorphism theme |
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
