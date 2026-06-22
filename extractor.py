@@ -24,3 +24,4 @@ def extract_text(file):
         return df.to_string()
 
     return ""
+    
